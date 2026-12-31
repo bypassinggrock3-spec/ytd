@@ -12,7 +12,7 @@ from fastapi.middleware.cors import CORSMiddleware
 APP_ORIGINS = [
     x.strip() for x in os.getenv(
         "ALLOWED_ORIGINS",
-        "https://pawsocks.lat,https://www.pawsocks.lat,http://localhost:5500"
+        "https://bypassinggrock3-spec.github.io/ytd/,https://bypassinggrock3-spec.github.io/ytd/,http://localhost:5500"
     ).split(",") if x.strip()
 ]
 PUBLISHER_TOKEN = os.getenv("PUBLISHER_TOKEN", "")
